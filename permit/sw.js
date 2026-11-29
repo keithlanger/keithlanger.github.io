@@ -1,7 +1,7 @@
 const scope = self.registration.scope;
 const prefix = 'ohio-permit:'+scope+':';
-const cacheName = prefix+'5486d58200255fd9';
-const files = ["./assets/html2canvas.esm-QH1iLAAe.js","./assets/index-DXR0RQyk.js","./assets/index-DhW6itke.css","./assets/index.es-_hzpNF1a.js","./assets/purify.es-BKvm9NlY.js","./icons/192.png","./icons/512.png","./icons/apple.png","./icons/maskable.png","./index.html","./manifest.webmanifest"];
+const cacheName = prefix+'a67f8c06510c4c10';
+const files = ["./assets/html2canvas.esm-QH1iLAAe.js","./assets/index-D4HJafMl.css","./assets/index-RkLH29BH.js","./assets/index.es-DEIBQhIR.js","./assets/purify.es-BKvm9NlY.js","./icons/192.png","./icons/512.png","./icons/apple.png","./icons/maskable.png","./index.html","./manifest.webmanifest"];
 self.addEventListener('install', event => {
  event.waitUntil(caches.open(cacheName).then(cache=>cache.addAll(files.map(f=>new Request(new URL(f,scope),{cache:'reload'})))));
 });
