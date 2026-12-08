@@ -37,8 +37,14 @@
     <div class="container">
       <a class="brand" href="#top">
         <span class="brand-mark"><i class="fas fa-code"></i></span>
-        Nexus Digital
+        <span class="brand-text">Nexus Digital</span>
       </a>
+
+      <div class="nav-search">
+        <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+        <input type="search" id="appSearch" placeholder="Search all apps…" aria-label="Search all demo applications" autocomplete="off">
+        <kbd aria-hidden="true">/</kbd>
+      </div>
 
       <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
         <i class="fas fa-bars"></i>
@@ -87,117 +93,6 @@
       </div>
     </div>
   </header>
-
-  <!-- ============ AI ============ -->
-  <section class="section" id="ai">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">AI</span>
-        <h2>AI demos</h2>
-        <div class="ai-notice">
-          <p>The AI demos require an invite code. <button type="button" class="ai-copy-email" id="copyAiEmail"><span id="aiEmailText">Copy my email address</span></button> to request an invite code.</p>
-        </div>
-      </div>
-
-      <div class="grid">
-        <article class="card reveal" data-name="ai_starbound starbound sci-fi science fiction cinematic adventure AI storytelling character campaign universes alliances enemies worlds">
-          <div class="card-icon"><i class="fas fa-rocket"></i></div>
-          <h3>STARBOUND</h3>
-          <p>An AI-powered cinematic sci-fi adventure where your choices shape the story. Create a character, explore six original universes, forge alliances, face dangerous enemies, and shape the fate of worlds through dynamic storytelling and persistent campaigns.</p>
-          <div class="tags"><span class="tag">AI Storytelling</span><span class="tag">Sci-Fi Adventure</span><span class="tag">Campaigns</span></div>
-          <a class="card-link" href="ai_starbound/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
-        </article>
-
-        <article class="card reveal" data-name="ai_bidwise bidwise proposal intelligence RFP vendor documents evidence RAG retrieval augmented generation">
-          <div class="card-icon"><i class="fas fa-file-signature"></i></div>
-          <h3>BidWise Proposal Intelligence</h3>
-          <p>Analyze RFP requirements, find evidence across vendor documents, and generate traceable, evidence-grounded proposal responses.</p>
-          <div class="tags"><span class="tag">AI</span><span class="tag">RAG</span><span class="tag">Proposal Intelligence</span></div>
-          <a class="card-link" href="ai_bidwise/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
-        </article>
-
-        <article class="card reveal" data-name="ai_codepilot codepilot code review security reliability maintainability">
-          <div class="card-icon"><i class="fas fa-code"></i></div>
-          <h3>CodePilot Review Lab</h3>
-          <p>A hands-on code review lab for security, reliability, and maintainability. Explore findings, inspect evidence, and apply better engineering habits.</p>
-          <div class="tags"><span class="tag">AI</span><span class="tag">Code Review</span><span class="tag">Security</span></div>
-          <a class="card-link" href="ai_codepilot/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
-        </article>
-        
-        <article class="card reveal" data-name="ai_ops-copilot ops copilot operational intelligence performance issues alerts briefings reports">
-          <div class="card-icon"><i class="fas fa-gauge-high"></i></div>
-          <h3>Ops Copilot</h3>
-          <p>Turn operational data into actionable insights with performance summaries, prioritized alerts, emerging issues, and recommended next steps. Export briefings as PDF, Markdown, or JSON.</p>
-          <div class="tags"><span class="tag">AI</span><span class="tag">Ops Intelligence</span><span class="tag">Reporting</span></div>
-          <a class="card-link" href="ai_ops-copilot/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
-        </article>
-
-        <article class="card reveal" data-name="ai_flowops flowops process optimizer business process intelligence workflow bottlenecks approval delays SLA labor costs scenario simulator">
-          <div class="card-icon"><i class="fas fa-diagram-project"></i></div>
-          <h3>FlowOps — AI Process Optimizer</h3>
-          <p>Analyze business workflows to uncover bottlenecks, rework, SLA risks, and labor costs. Simulate process improvements and explore projected outcomes with offline or live AI analysis.</p>
-          <div class="tags"><span class="tag">AI</span><span class="tag">Process Intelligence</span><span class="tag">Scenario Simulator</span></div>
-          <a class="card-link" href="ai_flowops/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
-        </article>
-
-        <article class="card reveal" data-name="ai_rag rag retrieval augmented generation dinosaur park">
-          <div class="card-icon"><i class="fas fa-brain"></i></div>
-          <h3>Dinosaur Park RAG Demo</h3>
-          <p>Ask questions about a fictional park with real dinosaurs using a live retrieval-augmented generation server.</p>
-          <div class="tags"><span class="tag">AI</span><span class="tag">RAG</span><span class="tag">Live Server</span></div>
-          <a class="card-link" href="ai_rag/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
-        </article>
-
-        <article class="card reveal" data-name="ai_agent order support agent function calling tools semantic kernel">
-          <div class="card-icon"><i class="fas fa-headset"></i></div>
-          <h3>Order Support Agent</h3>
-          <p>An AI support assistant that uses tools to look up orders and help customers resolve common issues.</p>
-          <div class="tags"><span class="tag">AI Agent</span><span class="tag">Tool Calling</span><span class="tag">.NET</span></div>
-          <a class="card-link" href="ai_agent/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
-        </article>
-
-        <article class="card reveal" data-name="ai_docs invoice extraction document processing pdf structured data">
-          <div class="card-icon"><i class="fas fa-file-invoice"></i></div>
-          <h3>Invoice Extraction</h3>
-          <p>Process invoice documents and extract key fields into structured data with AI.</p>
-          <div class="tags"><span class="tag">AI</span><span class="tag">Documents</span><span class="tag">Data Extraction</span></div>
-          <a class="card-link" href="ai_docs/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
-        </article>
-
-        <article class="card reveal" data-name="ai_search semantic search vector embeddings ranking">
-          <div class="card-icon"><i class="fas fa-magnifying-glass"></i></div>
-          <h3>Semantic Search</h3>
-          <p>Find relevant results by meaning, with vector-based search across a sample dataset.</p>
-          <div class="tags"><span class="tag">AI</span><span class="tag">Embeddings</span><span class="tag">Search</span></div>
-          <a class="card-link" href="ai_search/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
-        </article>
-
-        <article class="card reveal" data-name="ai_ml ticket classifier machine learning ml.net classification">
-          <div class="card-icon"><i class="fas fa-chart-line"></i></div>
-          <h3>Ticket Classifier</h3>
-          <p>Explore a machine-learning model that classifies support tickets by category.</p>
-          <div class="tags"><span class="tag">Machine Learning</span><span class="tag">ML.NET</span><span class="tag">Classification</span></div>
-          <a class="card-link" href="ai_ml/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
-        </article>
-
-        <article class="card reveal" data-name="ai_evals evaluation harness llm testing cost latency">
-          <div class="card-icon"><i class="fas fa-vial"></i></div>
-          <h3>AI Evaluation Harness</h3>
-          <p>Run repeatable checks on AI responses and compare quality, cost, and latency.</p>
-          <div class="tags"><span class="tag">AI</span><span class="tag">Evaluation</span><span class="tag">Testing</span></div>
-          <a class="card-link" href="ai_evals/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
-        </article>
-
-        <article class="card reveal" data-name="ai_agents research team multi-agent workflow researcher writer reviewer">
-          <div class="card-icon"><i class="fas fa-users"></i></div>
-          <h3>Multi-Agent Research Team</h3>
-          <p>Coordinate a team of AI agents to research a topic, draft a response, and review the result.</p>
-          <div class="tags"><span class="tag">AI Agents</span><span class="tag">Orchestration</span><span class="tag">Workflow</span></div>
-          <a class="card-link" href="ai_agents/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
-        </article>
-      </div>
-    </div>
-  </section>
 
   <!-- ============ WORK ============ -->
   <section class="section" id="work">
@@ -483,6 +378,117 @@
     </div>
   </section>
 
+  <!-- ============ AI ============ -->
+  <section class="section" id="ai">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">AI</span>
+        <h2>AI demos</h2>
+        <div class="ai-notice">
+          <p>The AI demos require an invite code. <button type="button" class="ai-copy-email" id="copyAiEmail"><span id="aiEmailText">Copy my email address</span></button> to request an invite code.</p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="card reveal" data-name="ai_starbound starbound sci-fi science fiction cinematic adventure AI storytelling character campaign universes alliances enemies worlds">
+          <div class="card-icon"><i class="fas fa-rocket"></i></div>
+          <h3>STARBOUND</h3>
+          <p>An AI-powered cinematic sci-fi adventure where your choices shape the story. Create a character, explore six original universes, forge alliances, face dangerous enemies, and shape the fate of worlds through dynamic storytelling and persistent campaigns.</p>
+          <div class="tags"><span class="tag">AI Storytelling</span><span class="tag">Sci-Fi Adventure</span><span class="tag">Campaigns</span></div>
+          <a class="card-link" href="ai_starbound/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="card reveal" data-name="ai_bidwise bidwise proposal intelligence RFP vendor documents evidence RAG retrieval augmented generation">
+          <div class="card-icon"><i class="fas fa-file-signature"></i></div>
+          <h3>BidWise Proposal Intelligence</h3>
+          <p>Analyze RFP requirements, find evidence across vendor documents, and generate traceable, evidence-grounded proposal responses.</p>
+          <div class="tags"><span class="tag">AI</span><span class="tag">RAG</span><span class="tag">Proposal Intelligence</span></div>
+          <a class="card-link" href="ai_bidwise/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="card reveal" data-name="ai_codepilot codepilot code review security reliability maintainability">
+          <div class="card-icon"><i class="fas fa-code"></i></div>
+          <h3>CodePilot Review Lab</h3>
+          <p>A hands-on code review lab for security, reliability, and maintainability. Explore findings, inspect evidence, and apply better engineering habits.</p>
+          <div class="tags"><span class="tag">AI</span><span class="tag">Code Review</span><span class="tag">Security</span></div>
+          <a class="card-link" href="ai_codepilot/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
+        </article>
+        
+        <article class="card reveal" data-name="ai_ops-copilot ops copilot operational intelligence performance issues alerts briefings reports">
+          <div class="card-icon"><i class="fas fa-gauge-high"></i></div>
+          <h3>Ops Copilot</h3>
+          <p>Turn operational data into actionable insights with performance summaries, prioritized alerts, emerging issues, and recommended next steps. Export briefings as PDF, Markdown, or JSON.</p>
+          <div class="tags"><span class="tag">AI</span><span class="tag">Ops Intelligence</span><span class="tag">Reporting</span></div>
+          <a class="card-link" href="ai_ops-copilot/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="card reveal" data-name="ai_flowops flowops process optimizer business process intelligence workflow bottlenecks approval delays SLA labor costs scenario simulator">
+          <div class="card-icon"><i class="fas fa-diagram-project"></i></div>
+          <h3>FlowOps — AI Process Optimizer</h3>
+          <p>Analyze business workflows to uncover bottlenecks, rework, SLA risks, and labor costs. Simulate process improvements and explore projected outcomes with offline or live AI analysis.</p>
+          <div class="tags"><span class="tag">AI</span><span class="tag">Process Intelligence</span><span class="tag">Scenario Simulator</span></div>
+          <a class="card-link" href="ai_flowops/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="card reveal" data-name="ai_rag rag retrieval augmented generation dinosaur park">
+          <div class="card-icon"><i class="fas fa-brain"></i></div>
+          <h3>Dinosaur Park RAG Demo</h3>
+          <p>Ask questions about a fictional park with real dinosaurs using a live retrieval-augmented generation server.</p>
+          <div class="tags"><span class="tag">AI</span><span class="tag">RAG</span><span class="tag">Live Server</span></div>
+          <a class="card-link" href="ai_rag/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="card reveal" data-name="ai_agent order support agent function calling tools semantic kernel">
+          <div class="card-icon"><i class="fas fa-headset"></i></div>
+          <h3>Order Support Agent</h3>
+          <p>An AI support assistant that uses tools to look up orders and help customers resolve common issues.</p>
+          <div class="tags"><span class="tag">AI Agent</span><span class="tag">Tool Calling</span><span class="tag">.NET</span></div>
+          <a class="card-link" href="ai_agent/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="card reveal" data-name="ai_docs invoice extraction document processing pdf structured data">
+          <div class="card-icon"><i class="fas fa-file-invoice"></i></div>
+          <h3>Invoice Extraction</h3>
+          <p>Process invoice documents and extract key fields into structured data with AI.</p>
+          <div class="tags"><span class="tag">AI</span><span class="tag">Documents</span><span class="tag">Data Extraction</span></div>
+          <a class="card-link" href="ai_docs/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="card reveal" data-name="ai_search semantic search vector embeddings ranking">
+          <div class="card-icon"><i class="fas fa-magnifying-glass"></i></div>
+          <h3>Semantic Search</h3>
+          <p>Find relevant results by meaning, with vector-based search across a sample dataset.</p>
+          <div class="tags"><span class="tag">AI</span><span class="tag">Embeddings</span><span class="tag">Search</span></div>
+          <a class="card-link" href="ai_search/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="card reveal" data-name="ai_ml ticket classifier machine learning ml.net classification">
+          <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+          <h3>Ticket Classifier</h3>
+          <p>Explore a machine-learning model that classifies support tickets by category.</p>
+          <div class="tags"><span class="tag">Machine Learning</span><span class="tag">ML.NET</span><span class="tag">Classification</span></div>
+          <a class="card-link" href="ai_ml/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="card reveal" data-name="ai_evals evaluation harness llm testing cost latency">
+          <div class="card-icon"><i class="fas fa-vial"></i></div>
+          <h3>AI Evaluation Harness</h3>
+          <p>Run repeatable checks on AI responses and compare quality, cost, and latency.</p>
+          <div class="tags"><span class="tag">AI</span><span class="tag">Evaluation</span><span class="tag">Testing</span></div>
+          <a class="card-link" href="ai_evals/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="card reveal" data-name="ai_agents research team multi-agent workflow researcher writer reviewer">
+          <div class="card-icon"><i class="fas fa-users"></i></div>
+          <h3>Multi-Agent Research Team</h3>
+          <p>Coordinate a team of AI agents to research a topic, draft a response, and review the result.</p>
+          <div class="tags"><span class="tag">AI Agents</span><span class="tag">Orchestration</span><span class="tag">Workflow</span></div>
+          <a class="card-link" href="ai_agents/" target="_blank" rel="noopener">Try the Demo <i class="fas fa-arrow-right"></i></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ RETRO ============ -->
   <section class="section" id="retro" aria-labelledby="retro-heading">
     <div class="container">
@@ -711,6 +717,8 @@
     var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
     var empty = document.getElementById('empty');
     var activeFilter = 'all';
+    var searchInput = document.getElementById('appSearch');
+    var searchTerm = '';
 
     // Derive counts from the DOM so they can never drift out of sync.
     chips.forEach(function (chip) {
@@ -723,17 +731,46 @@
       chip.insertAdjacentHTML('beforeend', ' <span class="count">' + n + '</span>');
     });
 
+    function matchesSearch(card) {
+      if (!searchTerm) return true;
+      var title = card.querySelector('h3');
+      var haystack = ((card.getAttribute('data-name') || '') + ' ' +
+        (title ? title.textContent : '')).toLowerCase();
+      return searchTerm.split(/\s+/).every(function (word) {
+        return haystack.indexOf(word) !== -1;
+      });
+    }
+
     function applyFilters() {
       var shown = 0;
 
+      // Work grid: category chips + search
       cards.forEach(function (card) {
         var cats = card.getAttribute('data-cat').split(' ');
-        var show = activeFilter === 'all' || cats.indexOf(activeFilter) !== -1;
+        var inCategory = activeFilter === 'all' || cats.indexOf(activeFilter) !== -1;
+        var show = inCategory && matchesSearch(card);
 
         card.classList.toggle('hidden', !show);
         if (show) shown++;
       });
 
+      // AI and Retro sections: search only
+      ['ai', 'retro'].forEach(function (id) {
+        var section = document.getElementById(id);
+        var sectionCards = Array.prototype.slice.call(section.querySelectorAll('.card'));
+        var sectionShown = 0;
+
+        sectionCards.forEach(function (card) {
+          var show = matchesSearch(card);
+          card.classList.toggle('hidden', !show);
+          if (show) sectionShown++;
+        });
+
+        section.classList.toggle('search-hidden', sectionShown === 0);
+        shown += sectionShown;
+      });
+
+      // Empty message only when nothing matches anywhere on the page
       empty.classList.toggle('show', shown === 0);
     }
 
@@ -744,6 +781,41 @@
         activeFilter = chip.getAttribute('data-filter');
         applyFilters();
       });
+    });
+
+    // Bring the first match into view when the hero is pushing results below the fold
+    function scrollToFirstMatch() {
+      var first = document.querySelector('#work .card:not(.hidden), #ai .card:not(.hidden), #retro .card:not(.hidden)');
+      if (!first) return;
+
+      var top = first.getBoundingClientRect().top;
+      var comfortablyVisible = top >= 0 && top < window.innerHeight * 0.7;
+      if (comfortablyVisible) return;
+
+      first.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+    }
+
+    searchInput.addEventListener('input', function () {
+      searchTerm = searchInput.value.trim().toLowerCase();
+      applyFilters();
+      if (searchTerm) scrollToFirstMatch();
+    });
+
+    searchInput.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && searchInput.value) {
+        searchInput.value = '';
+        searchTerm = '';
+        applyFilters();
+      }
+    });
+
+    // Press "/" anywhere on the page to jump to search
+    document.addEventListener('keydown', function (e) {
+      var tag = e.target.tagName;
+      if (e.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA' && !e.target.isContentEditable) {
+        e.preventDefault();
+        searchInput.focus();
+      }
     });
   })();
   </script>
