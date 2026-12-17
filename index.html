@@ -52,6 +52,7 @@
 
       <ul class="nav-links" id="navLinks">
         <li><a href="#work">Work</a></li>
+        <li><a href="#kids">Kids</a></li>
         <li><a href="#ai">AI</a></li>
         <li><a href="#retro">Retro</a></li>
         <li><a href="#contact">About</a></li>
@@ -116,7 +117,6 @@
         <button class="chip" data-filter="enterprise">Enterprise Ops</button>
         <button class="chip" data-filter="smart-city">Smart City</button>
         <button class="chip" data-filter="ai">AI Tools</button>
-        <button class="chip" data-filter="kids">Kids &amp; Learning</button>
         <button class="chip" data-filter="concept">Speculative</button>
       </div>
 
@@ -384,6 +384,32 @@
           <div class="tags"><span class="tag">AI</span><span class="tag">Workflow</span><span class="tag">Creative Tools</span></div>
           <a class="card-link" href="promptlab/" target="_blank" rel="noopener">View Demo <i class="fas fa-arrow-right"></i></a>
         </article>
+      </div>
+
+      <div class="empty-state" id="empty">
+        <i class="fas fa-magnifying-glass"></i>
+        <p>No projects match that search.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ KIDS ============ -->
+  <section class="section" id="kids" aria-labelledby="kids-heading">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Kids</span>
+        <h2 id="kids-heading">Games for little explorers</h2>
+      </div>
+
+      <div class="grid">
+        <article class="card reveal" data-name="pip star quest pip and the fallen stars fox adventure preschool voice-guided puzzles shapes fishing counting maze memory patterns frog song colors no reading">
+          <div class="card-icon"><i class="fas fa-star" aria-hidden="true"></i></div>
+          <h3>Pip and the Fallen Stars</h3>
+          <p>A voice-guided adventure for preschoolers. The stars have fallen from the sky, and your child helps Pip the fox win back all seven by solving puzzles across a map: shape matching, fishing and counting, a maze, memory pairs, patterns, a frog song and color sorting. No reading is needed and there's no way to lose. Four skill levels let the game grow with him.</p>
+          <div class="tags"><span class="tag">Preschool</span><span class="tag">Voice-Guided</span><span class="tag">Puzzles</span><span class="tag">No Reading Needed</span></div>
+          <a class="card-link" href="pip-star-quest/" target="_blank" rel="noopener">Play Now <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
 
         <article class="card reveal" data-cat="kids" data-name="little learners toddler kids preschool matching letters numbers colors shapes animals games learning">
           <div class="card-icon"><i class="fas fa-shapes"></i></div>
@@ -400,14 +426,7 @@
           <div class="tags"><span class="tag">Kids</span><span class="tag">3D</span><span class="tag">Open-Ended</span><span class="tag">Building</span></div>
           <a class="card-link" href="toytable/" target="_blank" rel="noopener">Play Now <i class="fas fa-arrow-right"></i></a>
         </article>
-
       </div>
-
-      <div class="empty-state" id="empty">
-        <i class="fas fa-magnifying-glass"></i>
-        <p>No projects match that search.</p>
-      </div>
-
     </div>
   </section>
 
@@ -787,8 +806,8 @@
         if (show) shown++;
       });
 
-      // AI and Retro sections: search only
-      ['ai', 'retro'].forEach(function (id) {
+      // Kids, AI and Retro sections: search only
+      ['kids', 'ai', 'retro'].forEach(function (id) {
         var section = document.getElementById(id);
         var sectionCards = Array.prototype.slice.call(section.querySelectorAll('.card'));
         var sectionShown = 0;
@@ -818,7 +837,7 @@
 
     // Bring the first match into view when the hero is pushing results below the fold
     function scrollToFirstMatch() {
-      var first = document.querySelector('#work .card:not(.hidden), #ai .card:not(.hidden), #retro .card:not(.hidden)');
+      var first = document.querySelector('#work .card:not(.hidden), #kids .card:not(.hidden), #ai .card:not(.hidden), #retro .card:not(.hidden)');
       if (!first) return;
 
       var top = first.getBoundingClientRect().top;
