@@ -52,6 +52,7 @@
 
       <ul class="nav-links" id="navLinks">
         <li><a href="#work">Work</a></li>
+        <li><a href="#videos">Videos</a></li>
         <li><a href="#kids">Kids</a></li>
         <li><a href="#ai">AI</a></li>
         <li><a href="#retro">Retro</a></li>
@@ -84,7 +85,7 @@
 
       <div class="stats reveal">
         <div class="stat">
-          <div class="stat-num" data-count-source="#ai .card, #grid .card, #retro .card">0</div>
+          <div class="stat-num" data-count-source="#grid .card, #videos .card, #ai .card, #retro .card">0</div>
           <div class="stat-label">Demo Apps</div>
         </div>
         <div class="stat">
@@ -254,22 +255,6 @@
           <a class="card-link" href="connectly/" target="_blank" rel="noopener">View Demo <i class="fas fa-arrow-right"></i></a>
         </article>
 
-        <article class="card reveal" data-cat="media" data-name="tower through the ages film 3D animation history brick marble stained glass iron glass timelapse eras storm">
-          <div class="card-icon"><i class="fas fa-tower-observation" aria-hidden="true"></i></div>
-          <h3>Tower Through the Ages</h3>
-          <p>Watch a ring of ancient stones grow into a tower that spans human history. Brick, marble, tiled roofs and stained glass fly into place piece by piece, survive a fiery storm, and rise again in iron and glass above the clouds. This 30-second 3D film runs live in your browser: press play, jump between eras, or drag to explore.</p>
-          <div class="tags"><span class="tag">3D</span><span class="tag">Film</span><span class="tag">Interactive</span></div>
-          <a class="card-link" href="tower/" target="_blank" rel="noopener">Watch Film <i class="fas fa-arrow-right"></i></a>
-        </article>
-
-        <article class="card reveal" data-cat="media" data-name="six scenes in space film video 3D animation voyage asteroids ring station nebula fleet moon city music">
-          <div class="card-icon"><i class="fas fa-meteor" aria-hidden="true"></i></div>
-          <h3>Six Scenes in Space</h3>
-          <p>A one-minute voyage past drifting asteroids, a ring station, a glowing nebula and a fleet under way, to a city on a distant moon.</p>
-          <div class="tags"><span class="tag">3D</span><span class="tag">Film</span><span class="tag">Interactive</span></div>
-          <a class="card-link" href="space_video/" target="_blank" rel="noopener">Watch Film <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-        </article>
-
         <!-- Enterprise Ops -->
         <article class="card reveal" data-cat="enterprise" data-name="sentinel antivirus security console corporate endpoint">
           <div class="card-icon"><i class="fas fa-shield-halved"></i></div>
@@ -411,6 +396,42 @@
         <p>No projects match that search.</p>
       </div>
 
+    </div>
+  </section>
+
+  <!-- ============ VIDEOS ============ -->
+  <section class="section" id="videos" aria-labelledby="videos-heading">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Videos</span>
+        <h2 id="videos-heading">Films in your browser</h2>
+      </div>
+
+      <div class="grid">
+        <article class="card reveal" data-name="anywhen the film ad advertisement commercial trailer video 3D cinematic animation brand stays time travel listing posters worlds">
+          <div class="card-icon"><i class="fas fa-clapperboard" aria-hidden="true"></i></div>
+          <h3>Anywhen, the Film</h3>
+          <p>A cinematic 3D ad for Anywhen, the demo site for stays across all of time. The camera flies down a spiral of 110 listing posters in date order and dives into eleven 3D worlds, from a treehouse above sauropods to the last star. Press play, scrub, or drag to look around.</p>
+          <div class="tags"><span class="tag">3D</span><span class="tag">Film</span><span class="tag">Interactive</span></div>
+          <a class="card-link" href="anywhen_ad/" target="_blank" rel="noopener">Watch Film <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+
+        <article class="card reveal" data-name="tower through the ages film 3D animation history brick marble stained glass iron glass timelapse eras storm">
+          <div class="card-icon"><i class="fas fa-tower-observation" aria-hidden="true"></i></div>
+          <h3>Tower Through the Ages</h3>
+          <p>Watch a ring of ancient stones grow into a tower that spans human history. Brick, marble, tiled roofs and stained glass fly into place piece by piece, survive a fiery storm, and rise again in iron and glass above the clouds. This 30-second 3D film runs live in your browser: press play, jump between eras, or drag to explore.</p>
+          <div class="tags"><span class="tag">3D</span><span class="tag">Film</span><span class="tag">Interactive</span></div>
+          <a class="card-link" href="tower/" target="_blank" rel="noopener">Watch Film <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="card reveal" data-name="six scenes in space film video 3D animation voyage asteroids ring station nebula fleet moon city music">
+          <div class="card-icon"><i class="fas fa-meteor" aria-hidden="true"></i></div>
+          <h3>Six Scenes in Space</h3>
+          <p>A one-minute voyage past drifting asteroids, a ring station, a glowing nebula and a fleet under way, to a city on a distant moon.</p>
+          <div class="tags"><span class="tag">3D</span><span class="tag">Film</span><span class="tag">Interactive</span></div>
+          <a class="card-link" href="space_video/" target="_blank" rel="noopener">Watch Film <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -836,8 +857,8 @@
         if (show) shown++;
       });
 
-      // Kids, AI and Retro sections: search only
-      ['kids', 'ai', 'retro'].forEach(function (id) {
+      // Videos, Kids, AI and Retro sections: search only
+      ['videos', 'kids', 'ai', 'retro'].forEach(function (id) {
         var section = document.getElementById(id);
         var sectionCards = Array.prototype.slice.call(section.querySelectorAll('.card'));
         var sectionShown = 0;
@@ -867,7 +888,7 @@
 
     // Bring the first match into view when the hero is pushing results below the fold
     function scrollToFirstMatch() {
-      var first = document.querySelector('#work .card:not(.hidden), #kids .card:not(.hidden), #ai .card:not(.hidden), #retro .card:not(.hidden)');
+      var first = document.querySelector('#work .card:not(.hidden), #videos .card:not(.hidden), #kids .card:not(.hidden), #ai .card:not(.hidden), #retro .card:not(.hidden)');
       if (!first) return;
 
       var top = first.getBoundingClientRect().top;
