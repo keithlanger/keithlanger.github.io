@@ -1,0 +1,29 @@
+const FILES = {"index.html":"89a7ceaa6735","manifest.webmanifest":"70c4c3e68b3b","icons/apple-touch-icon.png":"b94c648b7aa8","icons/icon-192.png":"7eb32f6ad7c6","icons/icon-512.png":"e99825a537bc","icons/maskable-512.png":"391b199a1df8","voices/ep1.js":"fb703c25a7ea","voices/ep10.js":"982d2459f894","voices/ep11.js":"fe9da9adf67b","voices/ep12.js":"60979ffa6b64","voices/ep13.js":"64e2b53899ac","voices/ep14.js":"804368e30d9a","voices/ep15.js":"ff89f49ac1d9","voices/ep16.js":"42160ec43514","voices/ep17.js":"b69498f9e0d1","voices/ep18.js":"6e4a83b73c88","voices/ep2.js":"017f162987e5","voices/ep3.js":"f411ed6b13da","voices/ep4.js":"57559c64cadf","voices/ep5.js":"6c989d30b9fd","voices/ep6.js":"77e84cfea5a2","voices/ep7.js":"e12b2593e6e5","voices/ep8.js":"80dc93014c15","voices/ep9.js":"5c33193ae8eb"}
+// Service worker. The build puts FILES ({ path: fingerprint }) above this line.
+const CACHE = 'soggy-court'
+const key = (name) => new URL(`${name}?v=${FILES[name]}`, self.registration.scope).href
+
+self.addEventListener('install', (e) => e.waitUntil((async () => {
+  const cache = await caches.open(CACHE)
+  await Promise.all(Object.keys(FILES).map(async (name) => {
+    if (await cache.match(key(name))) return
+    let res = await fetch(new URL(name, self.registration.scope), { cache: 'reload' })
+    if (!res.ok) throw new Error(`${name}: ${res.status}`)
+    if (res.redirected) res = new Response(res.body, res) // a redirected reply can't open a page
+    await cache.put(key(name), res)
+  }))
+})()))
+
+// Runs once no page is using the old version, so old files are safe to drop.
+self.addEventListener('activate', (e) => e.waitUntil((async () => {
+  const cache = await caches.open(CACHE), keep = new Set(Object.keys(FILES).map(key))
+  await Promise.all((await cache.keys()).filter((r) => !keep.has(r.url)).map((r) => cache.delete(r)))
+  await self.clients.claim()
+})()))
+
+self.addEventListener('fetch', (e) => {
+  const url = e.request.url.split(/[?#]/)[0], scope = self.registration.scope
+  if (e.request.method !== 'GET' || !url.startsWith(scope)) return
+  const name = url.slice(scope.length) || 'index.html'
+  if (Object.hasOwn(FILES, name)) e.respondWith(caches.match(key(name)).then((hit) => hit || fetch(e.request)))
+})

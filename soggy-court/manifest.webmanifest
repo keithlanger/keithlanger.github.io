@@ -1,0 +1,16 @@
+{
+  "name": "Soggy Court",
+  "short_name": "Soggy Court",
+  "description": "A paper cartoon about a very wet cul-de-sac",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d4f52",
+  "theme_color": "#0d4f52",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
