@@ -53,6 +53,7 @@
       <ul class="nav-links" id="navLinks">
         <li><a href="#work">Work</a></li>
         <li><a href="#videos">Videos</a></li>
+        <li><a href="#games">Games</a></li>
         <li><a href="#kids">Kids</a></li>
         <li><a href="#ai">AI</a></li>
         <li><a href="#retro">Retro</a></li>
@@ -85,7 +86,7 @@
 
       <div class="stats reveal">
         <div class="stat">
-          <div class="stat-num" data-count-source="#grid .card, #videos .card, #ai .card, #retro .card">0</div>
+          <div class="stat-num" data-count-source="#grid .card, #videos .card, #games .card, #ai .card, #retro .card">0</div>
           <div class="stat-label">Demo Apps</div>
         </div>
         <div class="stat">
@@ -486,6 +487,34 @@
           <p>A one-minute voyage past drifting asteroids, a ring station, a glowing nebula and a fleet under way, to a city on a distant moon.</p>
           <div class="tags"><span class="tag">3D</span><span class="tag">Film</span><span class="tag">Interactive</span></div>
           <a class="card-link" href="space_video/" target="_blank" rel="noopener">Watch Film <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GAMES ============ -->
+  <section class="section" id="games" aria-labelledby="games-heading">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Games</span>
+        <h2 id="games-heading">Play in your browser</h2>
+      </div>
+
+      <div class="grid">
+        <article class="card reveal" data-name="the vellum crown games vellum-crown-games seven realms jewels 3D fantasy map joust dragon flying hunt ice wall ciphers puzzles bells sailing relics">
+          <div class="card-icon"><i class="fas fa-chess-rook" aria-hidden="true"></i></div>
+          <h3>The Vellum Crown Games</h3>
+          <p>Seven realms, seven games, one crown. Joust, fly a dragon, hunt, hold the ice wall, crack sealed ciphers, ring the bells and sail for relics across an illustrated 3D fantasy map. Win all seven jewels to be crowned, or just fly around and take in the view.</p>
+          <div class="tags"><span class="tag">3D</span><span class="tag">Game</span><span class="tag">Fantasy</span></div>
+          <a class="card-link" href="vellum-crown-games/" target="_blank" rel="noopener">Play Now <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+
+        <article class="card reveal" data-name="vespera night fare vespera-night-fare flying taxi cab police chase neon megacity night 3D driving story endless">
+          <div class="card-icon"><i class="fas fa-taxi" aria-hidden="true"></i></div>
+          <h3>Vespera: Night Fare</h3>
+          <p>Fly a taxi through a neon megacity at night, or switch sides and hunt it down as the police. Five story fares, five police cases and two endless shifts.</p>
+          <div class="tags"><span class="tag">3D</span><span class="tag">Game</span><span class="tag">Flying</span></div>
+          <a class="card-link" href="vespera-night-fare/" target="_blank" rel="noopener">Play Now <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
         </article>
       </div>
     </div>
@@ -920,8 +949,8 @@
         if (show) shown++;
       });
 
-      // Videos, Kids, AI and Retro sections: search only
-      ['videos', 'kids', 'ai', 'retro'].forEach(function (id) {
+      // Videos, Games, Kids, AI and Retro sections: search only
+      ['videos', 'games', 'kids', 'ai', 'retro'].forEach(function (id) {
         var section = document.getElementById(id);
         var sectionCards = Array.prototype.slice.call(section.querySelectorAll('.card'));
         var sectionShown = 0;
@@ -951,7 +980,7 @@
 
     // Bring the first match into view when the hero is pushing results below the fold
     function scrollToFirstMatch() {
-      var first = document.querySelector('#work .card:not(.hidden), #videos .card:not(.hidden), #kids .card:not(.hidden), #ai .card:not(.hidden), #retro .card:not(.hidden)');
+      var first = document.querySelector('#work .card:not(.hidden), #videos .card:not(.hidden), #games .card:not(.hidden), #kids .card:not(.hidden), #ai .card:not(.hidden), #retro .card:not(.hidden)');
       if (!first) return;
 
       var top = first.getBoundingClientRect().top;
